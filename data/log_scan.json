@@ -1,0 +1,101 @@
+{
+  "inner_archives": 926,
+  "unique_user_and_size": 926,
+  "duplicate_archives_skipped": 0,
+  "archives_with_vpn_error_log": 844,
+  "error_lines": 8332487,
+  "distinct_signatures": 205,
+  "categories": {
+    "connection_reset": 97264,
+    "dns": 8075027,
+    "other": 8541,
+    "timeout": 2033,
+    "tls": 149608,
+    "unreachable": 14
+  },
+  "users_by_category": {
+    "connection_reset": 612,
+    "dns": 651,
+    "other": 87,
+    "timeout": 30,
+    "tls": 9,
+    "unreachable": 2
+  },
+  "top": [
+    {
+      "signature": "[Error] app/dns: failed to retrieve response for <HOST> > Post \"https://<DOH>\": io: read/write on closed pipe",
+      "occurrences": 4082843,
+      "user_archives": 497
+    },
+    {
+      "signature": "[Error] app/dns: failed to retrieve response for <HOST> > Post \"https://<DOH>\": context deadline exceeded",
+      "occurrences": 3272555,
+      "user_archives": 580
+    },
+    {
+      "signature": "[Error] app/dns: failed to retrieve response for <HOST> > Post \"https://<DOH>\": EOF",
+      "occurrences": 328821,
+      "user_archives": 513
+    },
+    {
+      "signature": "[Error] app/dns: UDP:<IP>:<N> cannot find the pending request",
+      "occurrences": 290035,
+      "user_archives": 392
+    },
+    {
+      "signature": "[Error] [<N>] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection)",
+      "occurrences": 140508,
+      "user_archives": 9
+    },
+    {
+      "signature": "[Error] proxy/tun: connection was refused",
+      "occurrences": 96329,
+      "user_archives": 611
+    },
+    {
+      "signature": "[Error] app/dns: failed to retrieve response for <HOST> > Post \"https://<DOH>\": context canceled",
+      "occurrences": 82521,
+      "user_archives": 9
+    },
+    {
+      "signature": "[Error] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection)",
+      "occurrences": 9100,
+      "user_archives": 8
+    },
+    {
+      "signature": "[Error] app/dns: failed to retrieve response for <HOST> > Post \"https://<DOH>\": http2: client connection lost",
+      "occurrences": 8045,
+      "user_archives": 307
+    },
+    {
+      "signature": "[Warning] core: Xray <N>.<N>.<N> started",
+      "occurrences": 7818,
+      "user_archives": 80
+    },
+    {
+      "signature": "[Error] app/dns: failed to retrieve response for <HOST> > context canceled",
+      "occurrences": 3392,
+      "user_archives": 9
+    },
+    {
+      "signature": "[Error] app/dns: failed to retrieve response for <HOST> > Post \"https://<DOH>\": unexpected EOF",
+      "occurrences": 2968,
+      "user_archives": 272
+    },
+    {
+      "signature": "[Error] proxy/tun: operation timed out",
+      "occurrences": 2033,
+      "user_archives": 30
+    },
+    {
+      "signature": "[Error] app/dns: failed to retrieve response for <HOST> > context deadline exceeded",
+      "occurrences": 1000,
+      "user_archives": 175
+    },
+    {
+      "signature": "[Error] app/dns: failed to pack dns query > packing Question: Name: zero length segment",
+      "occurrences": 944,
+      "user_archives": 1
+    }
+  ]
+}

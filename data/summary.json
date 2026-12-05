@@ -1,0 +1,520 @@
+{
+  "archive": {
+    "path": "db",
+    "bytes": 9830798668,
+    "schema_tables": 35,
+    "data_csv_tables": 41,
+    "data_csv_names": [
+      "adv_view_history",
+      "advertising_ids",
+      "client_app_config",
+      "country_disabled_products",
+      "currency_rates",
+      "device_code",
+      "devices",
+      "external_accounts",
+      "goose_db_version",
+      "locale",
+      "locations",
+      "metric_values",
+      "mobile_version",
+      "nodes",
+      "orders",
+      "payment_categories",
+      "payment_providers",
+      "product",
+      "product_period_discounts",
+      "product_periods",
+      "product_trial",
+      "proxy_user_connection_logs",
+      "referral_code_used",
+      "referral_config",
+      "referral_history",
+      "save_location",
+      "saved_payment_methods",
+      "server_categories",
+      "sessions",
+      "subscribe",
+      "task_history",
+      "transactions",
+      "user_blocks",
+      "user_connection_logs_02_26",
+      "user_connection_logs_03_04_26",
+      "user_connection_logs_05_26",
+      "user_connection_logs_06_26",
+      "user_connection_logs_07_26",
+      "user_connection_logs_08_26",
+      "user_connection_logs_09_26",
+      "users"
+    ],
+    "nested_log_archive_bytes": 5077652495
+  },
+  "catalog": {
+    "products": {
+      "4": {
+        "name": "Diamond",
+        "amount": "21.99",
+        "currency": "USD",
+        "limit_id": "4"
+      },
+      "1": {
+        "name": "Basic",
+        "amount": "0.00",
+        "currency": "USD",
+        "limit_id": "1"
+      },
+      "2": {
+        "name": "Silver",
+        "amount": "8.99",
+        "currency": "USD",
+        "limit_id": "2"
+      },
+      "3": {
+        "name": "Gold",
+        "amount": "12.49",
+        "currency": "USD",
+        "limit_id": "3"
+      },
+      "5": {
+        "name": "Lite",
+        "amount": "4.49",
+        "currency": "USD",
+        "limit_id": "5"
+      }
+    },
+    "trial_config": [
+      {
+        "product_id": "5",
+        "amount": "1.00",
+        "currency": "USD",
+        "duration": "72",
+        "enabled": "t",
+        "duration_days": "3"
+      }
+    ],
+    "periods": {
+      "1": "1 месяц",
+      "2": "6 месяцев",
+      "3": "1 год",
+      "4": "2 года"
+    }
+  },
+  "users": {
+    "rows": 1844880,
+    "unique_ids": 1844880,
+    "verified": 35246,
+    "guest_accounts": 32182,
+    "trial_used_accounts": 22197,
+    "deleted_accounts": 37173,
+    "role_counts": {
+      "guest": 1176913,
+      "client": 667962,
+      "admin": 5
+    },
+    "created_min": "2024-11-21 10:15:54",
+    "created_max": "2026-09-29 12:17:10",
+    "signup_month_counts": {
+      "2024-11": 86,
+      "2024-12": 103,
+      "2025-01": 195,
+      "2025-02": 99,
+      "2025-03": 931,
+      "2025-04": 3968,
+      "2025-05": 3584,
+      "2025-06": 5827,
+      "2025-07": 11997,
+      "2025-08": 13294,
+      "2025-09": 16894,
+      "2025-10": 19432,
+      "2025-11": 26818,
+      "2025-12": 57167,
+      "2026-01": 50065,
+      "2026-02": 61872,
+      "2026-03": 67948,
+      "2026-04": 34247,
+      "2026-05": 112306,
+      "2026-06": 128217,
+      "2026-07": 235833,
+      "2026-08": 416528,
+      "2026-09": 577469
+    }
+  },
+  "orders": {
+    "rows": 136006,
+    "unique_ordering_accounts": 41240,
+    "status_counts": {
+      "paid": 69942,
+      "failed": 53929,
+      "pending": 12135
+    },
+    "trial_flag_counts": {
+      "non_trial": 97086,
+      "trial": 38920
+    },
+    "trial_order_users": 31651,
+    "paid_trial_order_users": 22193,
+    "order_counts_by_product": {
+      "Lite": 121061,
+      "Gold": 1296,
+      "Silver": 13217,
+      "Diamond": 432
+    },
+    "trial_order_counts_by_product": {
+      "Lite": 38920
+    },
+    "paid_order_counts_by_trial_flag_and_product": {
+      "non_trial": {
+        "Lite": 41725,
+        "Silver": 5437,
+        "Gold": 487,
+        "Diamond": 95
+      },
+      "trial": {
+        "Lite": 22198
+      }
+    },
+    "created_min": "2025-04-17 12:23:38",
+    "created_max": "2026-09-29 11:42:30",
+    "distinct_amount_values": 353
+  },
+  "conversion": {
+    "observation_end": "2026-09-29 11:42:30",
+    "users_with_first_positive_nontrial_paid_order": 19284,
+    "share_of_paid_users_with_no_trial_used": 0.3475,
+    "paid_users_with_trial_before_purchase": 12339,
+    "paid_users_who_purchased_before_later_trial": 244,
+    "signup_to_first_paid_days": {
+      "n": 14870,
+      "median": 3.21,
+      "p25": 2.88,
+      "p75": 21.5
+    },
+    "trial_to_first_paid_days": {
+      "n": 12339,
+      "median": 2.88,
+      "p25": 2.88,
+      "p75": 2.88
+    },
+    "basic_subscription_to_first_paid_days": {
+      "n": 0,
+      "median": null,
+      "p25": null,
+      "p75": null
+    },
+    "trial_cohort_conversion": {
+      "7": {
+        "eligible": 21455,
+        "converted": 11202,
+        "rate": 0.5221
+      },
+      "30": {
+        "eligible": 18697,
+        "converted": 10285,
+        "rate": 0.5501
+      },
+      "90": {
+        "eligible": 14680,
+        "converted": 8216,
+        "rate": 0.5597
+      }
+    },
+    "no_trial_signup_cohort_conversion": {
+      "30": {
+        "eligible": 1213969,
+        "converted": 1197,
+        "rate": 0.001
+      },
+      "90": {
+        "eligible": 601962,
+        "converted": 996,
+        "rate": 0.0017
+      }
+    },
+    "order_trial_flag_vs_user_trial_timestamp_mismatch": 9460
+  },
+  "subscriptions": {
+    "rows": 69968,
+    "unique_subscribed_accounts": 29046,
+    "accounts_ever_on_basic_product_id_1": 0,
+    "rows_by_product": {
+      "Lite": 63921,
+      "Silver": 5436,
+      "Gold": 489,
+      "Diamond": 122
+    },
+    "rows_with_disabled_at": 59386,
+    "created_min": "2025-04-21 19:06:51",
+    "created_max": "2026-09-29 11:42:30",
+    "latest_expiration": "2092-07-03 03:00:00"
+  },
+  "transactions": {
+    "rows": 124863,
+    "status_counts": {
+      "failed": 53927,
+      "completed": 69686,
+      "pending": 1250
+    },
+    "unique_orders_with_transactions": 124863,
+    "status_cross_tab_with_order": {
+      "transaction=failed|order=failed": 53927,
+      "transaction=completed|order=paid": 69686,
+      "transaction=pending|order=pending": 1250
+    },
+    "rows_without_matching_order": 0,
+    "created_min": "2025-04-17 12:23:39",
+    "created_max": "2026-09-29 09:04:10"
+  },
+  "devices_and_identity": {
+    "device_rows": 2381480,
+    "client_type_counts": {
+      "(empty)": 1375294,
+      "mobile": 970455,
+      "web-extension": 21834,
+      "desktop": 5052,
+      "tv": 4850,
+      "web": 3993,
+      "string": 2
+    },
+    "os_counts": {
+      "(empty)": 1375295,
+      "android": 885797,
+      "ios": 42028,
+      "windows": 26651,
+      "androidTv": 22432,
+      "Windows": 19478,
+      "macOs": 3449,
+      "unknown": 2273,
+      "Linux": 1625,
+      "windows-10": 1383,
+      "Mac OS": 440,
+      "iOS": 251,
+      "Android": 160,
+      "Chromium OS": 73,
+      "mac-os-x-15": 61,
+      "Ubuntu": 57,
+      "android-9": 11,
+      "windows-8-1": 6,
+      "windows-7": 6,
+      "string": 2,
+      "mac-os-x-13": 2
+    },
+    "signals": {
+      "appmetrica_device_id": {
+        "distinct_nonempty_keys": 0,
+        "keys_shared_by_multiple_accounts": 0,
+        "accounts_on_shared_keys": 0,
+        "shared_keys_with_2plus_trial_accounts": 0,
+        "trial_accounts_on_shared_keys_with_2plus_trials": 0
+      },
+      "appmetrica_profile_id": {
+        "distinct_nonempty_keys": 0,
+        "keys_shared_by_multiple_accounts": 0,
+        "accounts_on_shared_keys": 0,
+        "shared_keys_with_2plus_trial_accounts": 0,
+        "trial_accounts_on_shared_keys_with_2plus_trials": 0
+      },
+      "ga4_client_id": {
+        "distinct_nonempty_keys": 2729,
+        "keys_shared_by_multiple_accounts": 42,
+        "accounts_on_shared_keys": 94,
+        "shared_keys_with_2plus_trial_accounts": 18,
+        "trial_accounts_on_shared_keys_with_2plus_trials": 40
+      },
+      "external_account": {
+        "distinct_nonempty_keys": 185529,
+        "keys_shared_by_multiple_accounts": 0,
+        "accounts_on_shared_keys": 0,
+        "shared_keys_with_2plus_trial_accounts": 0,
+        "trial_accounts_on_shared_keys_with_2plus_trials": 0
+      },
+      "payment_method_id": {
+        "distinct_nonempty_keys": 28516,
+        "keys_shared_by_multiple_accounts": 0,
+        "accounts_on_shared_keys": 0,
+        "shared_keys_with_2plus_trial_accounts": 0,
+        "trial_accounts_on_shared_keys_with_2plus_trials": 0
+      },
+      "devices.device_identifier": {
+        "distinct_nonempty_keys": 66336,
+        "keys_shared_by_multiple_accounts": 8888,
+        "accounts_on_shared_keys": 671266,
+        "shared_keys_with_2plus_trial_accounts": 727,
+        "trial_accounts_on_shared_keys_with_2plus_trials": 25066
+      }
+    }
+  },
+  "sessions": {
+    "rows": 3053671,
+    "unique_accounts": 1841654,
+    "created_min": "2025-04-15 12:11:09",
+    "created_max": "2026-09-29 12:20:13",
+    "last_access_after_creation_hours_median": 0.0
+  },
+  "advertising": {
+    "ad_view_events": 7552651,
+    "unique_accounts_with_views": 414504,
+    "accounts_ever_on_basic_with_views": 0,
+    "views_by_month": {
+      "2025-11": 75662,
+      "2026-01": 848297,
+      "2026-02": 909253,
+      "2026-03": 614845,
+      "2026-04": 245886,
+      "2026-05": 474213,
+      "2026-06": 537110,
+      "2026-07": 1067660,
+      "2026-08": 1273251,
+      "2026-09": 1506474
+    },
+    "views_per_account_median_among_viewers": 3.0
+  },
+  "connections": {
+    "rows": 22750410,
+    "unique_accounts": 1284664,
+    "rows_by_event_month": {
+      "2026-02": 1317322,
+      "2026-03": 844983,
+      "2026-04": 661167,
+      "2026-05": 997914,
+      "2026-06": 2425983,
+      "2026-07": 3295038,
+      "2026-08": 5248691,
+      "2026-09": 7959312
+    },
+    "rows_by_subscription_product_from_id": {
+      "Lite": 2044628,
+      "Silver": 518036,
+      "Gold": 63793,
+      "Diamond": 40571,
+      "unknown_subscription": 38
+    },
+    "rows_with_subscription_reference": 2667066,
+    "rows_without_subscription_reference": 20083344,
+    "rows_by_account_trial_history": {
+      "no_trial_or_unknown": 20747656,
+      "trial_used": 2002754
+    },
+    "accounts_by_trial_history": {
+      "no_trial_or_unknown": 1266908,
+      "trial_used": 17756
+    },
+    "created_min": "2026-02-01 00:00:01",
+    "created_max": "2026-09-29 13:42:38"
+  },
+  "operational_metrics": {
+    "rows": 955,
+    "metric_names": {
+      "arppu": 81,
+      "arpu": 81,
+      "subscription_churn_monthly": 81,
+      "mrr": 81,
+      "mrr_growth": 81,
+      "new_mrr": 81,
+      "expansion_mrr": 67,
+      "reactivation_mrr": 67,
+      "churned_mrr": 67,
+      "churned_paying_users_monthly": 67,
+      "retention_rate_monthly": 67,
+      "ltv_simple": 67,
+      "user_churn_rate_monthly": 67
+    },
+    "status_counts": {
+      "ok": 836,
+      "error": 119
+    }
+  },
+  "device_code_reuse": {
+    "rows": 275265,
+    "devices_with_multiple_accepted_accounts": 0,
+    "accounts_on_shared_devices": 0,
+    "devices_with_multiple_trial_accounts": 0,
+    "trial_accounts_on_those_devices": 0,
+    "accepted_accounts": 6708
+  },
+  "row_counts": {
+    "adv_view_history": 7552651,
+    "advertising_ids": 1478243,
+    "client_app_config": 4,
+    "country_disabled_products": 3,
+    "currency_rates": 3,
+    "device_code": 275265,
+    "devices": 2381480,
+    "external_accounts": 185529,
+    "goose_db_version": 104,
+    "locale": 2,
+    "locations": 253,
+    "metric_values": 955,
+    "mobile_version": 125,
+    "nodes": 88,
+    "orders": 136006,
+    "payment_categories": 3,
+    "payment_providers": 4,
+    "product": 5,
+    "product_period_discounts": 9,
+    "product_periods": 4,
+    "product_trial": 1,
+    "proxy_user_connection_logs": 340966,
+    "referral_code_used": 581,
+    "referral_config": 1,
+    "referral_history": 389,
+    "save_location": 114529,
+    "saved_payment_methods": 28516,
+    "server_categories": 0,
+    "sessions": 3053671,
+    "subscribe": 69968,
+    "task_history": 387,
+    "transactions": 124863,
+    "user_blocks": 246,
+    "user_connection_logs_02_26": 1317322,
+    "user_connection_logs_03_04_26": 1506150,
+    "user_connection_logs_05_26": 997914,
+    "user_connection_logs_06_26": 2425983,
+    "user_connection_logs_07_26": 3295038,
+    "user_connection_logs_08_26": 5248691,
+    "user_connection_logs_09_26": 7959312,
+    "users": 1844880
+  },
+  "data_quality": {
+    "malformed_row_widths_by_table": {},
+    "tables_referenced_by_product_but_not_exported": [
+      "sub_limit"
+    ],
+    "product_limit_ids": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "observation_max_event_time": "2026-09-29 13:42:38"
+  },
+  "client_logs": {
+    "nested_zip_count": null,
+    "nested_zip_users_matching_database": null,
+    "nested_zip_users_not_matching_database": null,
+    "nested_log_files": {},
+    "lines_by_file_type": {},
+    "errors_by_file_type": {},
+    "error_categories": {},
+    "error_signatures": {},
+    "signature_users": {},
+    "category_users": {},
+    "archive_users_with_errors": 0,
+    "archive_users_with_main_app_log": 0,
+    "versions": {},
+    "traffic_mention_lines": 0,
+    "quantified_traffic_mention_lines": 0,
+    "traffic_signatures": {},
+    "skipped_access_log_files": 0,
+    "skipped_access_log_bytes": 0,
+    "log_time_min": null,
+    "log_time_max": null,
+    "status": "not_scanned_due_to_nested_archive_cost",
+    "nested_archive_bytes": 5077652495,
+    "note": "Nested logs are included in db.zip but not scanned by this reproducible script because the compressed multi-gigabyte archive must be fully traversed before reaching individual client ZIPs.",
+    "users_affected_by_error_category": {},
+    "app_platform_versions": {},
+    "top_error_signatures": [],
+    "top_traffic_signatures": []
+  }
+}
