@@ -487,34 +487,5 @@
       "5"
     ],
     "observation_max_event_time": "2026-09-29 13:42:38"
-  },
-  "client_logs": {
-    "nested_zip_count": null,
-    "nested_zip_users_matching_database": null,
-    "nested_zip_users_not_matching_database": null,
-    "nested_log_files": {},
-    "lines_by_file_type": {},
-    "errors_by_file_type": {},
-    "error_categories": {},
-    "error_signatures": {},
-    "signature_users": {},
-    "category_users": {},
-    "archive_users_with_errors": 0,
-    "archive_users_with_main_app_log": 0,
-    "versions": {},
-    "traffic_mention_lines": 0,
-    "quantified_traffic_mention_lines": 0,
-    "traffic_signatures": {},
-    "skipped_access_log_files": 0,
-    "skipped_access_log_bytes": 0,
-    "log_time_min": null,
-    "log_time_max": null,
-    "status": "not_scanned_due_to_nested_archive_cost",
-    "nested_archive_bytes": 5077652495,
-    "note": "Nested logs are included in db.zip but not scanned by this reproducible script because the compressed multi-gigabyte archive must be fully traversed before reaching individual client ZIPs.",
-    "users_affected_by_error_category": {},
-    "app_platform_versions": {},
-    "top_error_signatures": [],
-    "top_traffic_signatures": []
   }
 }
